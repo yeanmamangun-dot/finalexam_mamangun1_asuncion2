@@ -21,6 +21,8 @@ Route::middleware('auth')->group(function () {
     Route::get('employee', [App\Http\Controllers\employeecontroller::class, 'index']);
     Route::post('employee', [App\Http\Controllers\employeecontroller::class, 'index']);
 
+    //creation
+     Route::get('employee', [App\Http\Controllers\employeecontroller::class, 'create']);
 
     Route::get('users', [\App\Http\Controllers\UserController::class, 'index'])->name('users.index');
 
